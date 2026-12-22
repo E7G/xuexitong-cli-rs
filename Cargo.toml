@@ -1,0 +1,37 @@
+[package]
+name = "xuexitong-cli-rs"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Read-only Chaoxing student CLI and MCP server"
+default-run = "xxt"
+
+[[bin]]
+name = "xxt"
+path = "src/main.rs"
+
+[dependencies]
+aes = "0.8.4"
+base64 = "0.22"
+cbc = "0.1.2"
+clap = { version = "4.5", features = ["derive"] }
+ego-tree = "0.9"
+scraper = { version = "0.21", default-features = false }
+anyhow = "1"
+regex = "1"
+percent-encoding = "2"
+reqwest_cookie_store = "0.8"
+cookie_store = "0.21"
+reqwest = { version = "0.12", default-features = false, features = ["native-tls", "json", "cookies"] }
+rmcp = { version = "3.11", features = ["transport-io", "schemars"] }
+rpassword = "7.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+tempfile = "3"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "sync", "time"] }
+url = "2"
+zeroize = "1.8"
+
+[profile.release]
+strip = true

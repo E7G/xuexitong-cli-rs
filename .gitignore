@@ -1,0 +1,8 @@
+/target/
+/downloads/
+/dist/
+/config.json
+*cookie*.json
+session.json
+.env*
+*.log
