@@ -91,7 +91,7 @@ cargo build --release --locked
 cargo run --locked -- --demo hw-ls 数字电路 --full
 ```
 
-发布：推送与 Cargo.toml 版本一致的 `v*` 标签，或在 Actions 的 Release 工作流指定已有标签。三平台构建与测试通过后生成草稿 Release、源码和校验文件。
+发布：推送与 Cargo.toml 版本一致的 `v*` 标签，或在 Actions 的 Release 工作流指定已有标签。三平台构建与测试通过后，草稿 Release 仅上传三个平台的二进制包和 SHA256SUMS.txt。源码使用 GitHub 自动提供的压缩包。
 
 ## 致谢和许可
 
